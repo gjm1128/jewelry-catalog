@@ -1,16 +1,17 @@
 # jewelry-catalog
 
-다공쥬 보석함 미니앱 상품 DB — 부쉐론·불가리·반클리프 아펠·까르띠에 공식몰의 반지·목걸이 카탈로그 (2026-12-26 조사, 1,668종).
+다공쥬 보석함 미니앱 상품 DB — 부쉐론·불가리·반클리프 아펠·까르띠에·쇼메 공식몰의 반지·목걸이 카탈로그 (2026-12-26~27 조사, 1,954종).
 공식몰 공개 목록 페이지에서 수집한 상품명·품번·가격·공식 URL·공식 이미지 URL만 담았습니다. 개인정보는 없습니다.
 
-- `catalog.json` — 배열 1,668건 (부쉐론 345 · 불가리 244 · 반클리프 아펠 423 · 까르띠에 656)
+- `catalog.json` — 배열 1,954건 (부쉐론 345 · 불가리 244 · 반클리프 아펠 423 · 까르띠에 656 · 쇼메 286)
+  - 쇼메(2026-12-27): `chaumet.com` Shopify products.json 8개 로케일(ko-kr·ja-jp·zh-hk·zh-tw·fr-fr·en-us·en-gb·en-sg)에서 수집. 반지 164 · 목걸이(펜던트·네크리스) 122. 가격이 0으로 표시된 123종은 `krPrice`/`jpPrice`가 `null`.
 - 갱신: `catalog.json`을 교체하면 미니앱 백엔드가 24시간 안에 다시 받아갑니다.
 
 ## 필드
 
 | 필드 | 설명 |
 |---|---|
-| `brand` | `boucheron` / `bvlgari` / `vca` / `cartier` |
+| `brand` | `boucheron` / `bvlgari` / `vca` / `cartier` / `chaumet` |
 | `category` | `ring` / `necklace` |
 | `line` | 컬렉션(라인) 이름 |
 | `name` | 상품명(한국 공식몰 표기) |
