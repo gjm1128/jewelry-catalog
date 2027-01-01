@@ -14,7 +14,8 @@
   "alreadyInApp": true,
   "nameEn": "Quatre Classique Ring XS",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "18K 옐로우 골드 · 로즈 골드 · 화이트 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -31,7 +32,8 @@
   "alreadyInApp": true,
   "nameEn": "Quatre Classique Small Ring",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "18K 옐로우 골드 · 로즈 골드 · 화이트 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -48,7 +50,8 @@
   "alreadyInApp": true,
   "nameEn": "Quatre Classique Small Ring",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "18K 옐로우 골드 · 로즈 골드 · 화이트 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -201,7 +204,8 @@
   "alreadyInApp": true,
   "nameEn": "Quatre Classique Large Ring",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "18K 옐로우 골드 · 로즈 골드 · 화이트 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -524,7 +528,8 @@
   "alreadyInApp": true,
   "nameEn": "Quatre Black Edition Small Ring",
   "variant": "QUATRE BLACK EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "18K 화이트 골드 · 블랙 PVD"
  },
  {
   "brand": "boucheron",
@@ -3295,7 +3300,8 @@
   "alreadyInApp": true,
   "nameEn": "Quatre Classique Pendant, large model ",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "18K 옐로우 골드 · 로즈 골드 · 화이트 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3601,7 +3607,8 @@
   "alreadyInApp": true,
   "nameEn": "Quatre Black Edition Pendant, large model ",
   "variant": "QUATRE BLACK EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "18K 화이트 골드 · 블랙 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -15701,7 +15708,7 @@
   "fetchedAt": "2026-12-26T21:49:16+09:00",
   "alreadyInApp": true,
   "sku": "362345",
-  "material": "옐로 골드",
+  "material": "옐로우 골드 · 로즈 골드 · 다이아몬드",
   "appId": "BV-B01-DP-YGPG",
   "jpSource": "bulgari.com/ja-jp"
  },
@@ -15719,7 +15726,7 @@
   "fetchedAt": "2026-12-26T21:49:16+09:00",
   "alreadyInApp": true,
   "sku": "362394",
-  "material": "화이트 골드",
+  "material": "화이트 골드 · 다이아몬드",
   "appId": "BV-B01-DP-WG",
   "jpSource": "bulgari.com/ja-jp"
  },
@@ -33550,7 +33557,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Grosgrain Studs",
   "variant": "QUATRE GROSGRAIN",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "18K 옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -35284,7 +35292,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique bracelet",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "18K 옐로우 골드 · 화이트 골드 · 핑크 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
