@@ -15,7 +15,7 @@
   "nameEn": "Quatre Classique Ring XS",
   "variant": "QUATRE CLASSIQUE",
   "jpSource": "boucheron.com/ja_jp",
-  "material": "18K 옐로우 골드 · 로즈 골드 · 화이트 골드 · 브라운 PVD · 다이아몬드"
+  "material": "옐로우 골드 · 로즈 골드 · 화이트 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -33,7 +33,7 @@
   "nameEn": "Quatre Classique Small Ring",
   "variant": "QUATRE CLASSIQUE",
   "jpSource": "boucheron.com/ja_jp",
-  "material": "18K 옐로우 골드 · 로즈 골드 · 화이트 골드 · 브라운 PVD · 다이아몬드"
+  "material": "옐로우 골드 · 로즈 골드 · 화이트 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -51,7 +51,7 @@
   "nameEn": "Quatre Classique Small Ring",
   "variant": "QUATRE CLASSIQUE",
   "jpSource": "boucheron.com/ja_jp",
-  "material": "18K 옐로우 골드 · 로즈 골드 · 화이트 골드 · 브라운 PVD"
+  "material": "옐로우 골드 · 로즈 골드 · 화이트 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -68,7 +68,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Large Ring",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -85,7 +86,8 @@
   "alreadyInApp": true,
   "nameEn": "Quatre Black Edition Ring XS",
   "variant": "QUATRE BLACK EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -102,7 +104,8 @@
   "alreadyInApp": true,
   "nameEn": "Quatre Black Edition Small Ring",
   "variant": "QUATRE BLACK EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -119,7 +122,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Wedding Band",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -136,7 +140,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Wedding Band",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘"
  },
  {
   "brand": "boucheron",
@@ -153,7 +158,8 @@
   "alreadyInApp": false,
   "nameEn": "Grosgrain yellow gold wedding band",
   "variant": "QUATRE GROSGRAIN",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -170,7 +176,8 @@
   "alreadyInApp": false,
   "nameEn": "GROSGRAIN WHITE GOLD WEDDING BAND",
   "variant": "QUATRE GROSGRAIN",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -187,7 +194,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Wedding Band, large model",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 옐로우 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -205,7 +213,7 @@
   "nameEn": "Quatre Classique Large Ring",
   "variant": "QUATRE CLASSIQUE",
   "jpSource": "boucheron.com/ja_jp",
-  "material": "18K 옐로우 골드 · 로즈 골드 · 화이트 골드 · 브라운 PVD"
+  "material": "옐로우 골드 · 로즈 골드 · 화이트 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -222,7 +230,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Ring",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -239,7 +248,8 @@
   "alreadyInApp": false,
   "nameEn": "Two Finger Quatre Classique Ring",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -256,7 +266,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Large Ring",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -273,7 +284,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique engagement ring",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -290,7 +302,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre White Edition Large Ring",
   "variant": "QUATRE WHITE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 화이트 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -307,7 +320,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre White Edition Small Ring",
   "variant": "QUATRE WHITE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 화이트 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -324,7 +338,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre White Edition Small Ring",
   "variant": "QUATRE WHITE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 화이트 세라믹"
  },
  {
   "brand": "boucheron",
@@ -341,7 +356,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre White Edition Large Ring",
   "variant": "QUATRE WHITE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 화이트 세라믹"
  },
  {
   "brand": "boucheron",
@@ -358,7 +374,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Blue Edition Small Ring",
   "variant": "QUATRE BLUE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 로즈 골드 · 화이트 골드 · 블루 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -375,7 +392,8 @@
   "alreadyInApp": true,
   "nameEn": "Quatre Wedding Band Double White Edition",
   "variant": "QUATRE DOUBLE WHITE  EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 화이트 세라믹"
  },
  {
   "brand": "boucheron",
@@ -392,7 +410,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Wedding Band Double White Edition",
   "variant": "QUATRE DOUBLE WHITE  EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 화이트 세라믹"
  },
  {
   "brand": "boucheron",
@@ -409,7 +428,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Double White Edition Small Ring",
   "variant": "QUATRE DOUBLE WHITE  EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 화이트 세라믹"
  },
  {
   "brand": "boucheron",
@@ -426,7 +446,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Double White Edition Small Ring",
   "variant": "QUATRE DOUBLE WHITE  EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 화이트 세라믹"
  },
  {
   "brand": "boucheron",
@@ -443,7 +464,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Double White Edition Large Ring",
   "variant": "QUATRE DOUBLE WHITE  EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 화이트 세라믹"
  },
  {
   "brand": "boucheron",
@@ -460,7 +482,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Red Edition Ring",
   "variant": "QUATRE RED EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 레드 세라믹"
  },
  {
   "brand": "boucheron",
@@ -477,7 +500,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Red Edition Small Ring",
   "variant": "QUATRE RED EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 로즈 골드 · 화이트 골드 · 레드 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -494,7 +518,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Red Edition Large Ring",
   "variant": "QUATRE RED EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 레드 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -511,7 +536,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Red Edition Ring",
   "variant": "QUATRE RED EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 로즈 골드 · 레드 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -529,7 +555,7 @@
   "nameEn": "Quatre Black Edition Small Ring",
   "variant": "QUATRE BLACK EDITION",
   "jpSource": "boucheron.com/ja_jp",
-  "material": "18K 화이트 골드 · 블랙 PVD"
+  "material": "화이트 골드 · 블랙 PVD"
  },
  {
   "brand": "boucheron",
@@ -546,7 +572,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Black Edition Wedding Band, large model",
   "variant": "QUATRE BLACK EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 PVD"
  },
  {
   "brand": "boucheron",
@@ -563,7 +590,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Black Edition Large Ring",
   "variant": "QUATRE BLACK EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -580,7 +608,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Wedding Band",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -597,7 +626,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Engagement ring",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -614,7 +644,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Engagement Ring",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -631,7 +662,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Clou de Paris Wedding Band",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -648,7 +680,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Ring ",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -665,7 +698,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Small Ring",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -682,7 +716,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Openwork Ring",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -699,7 +734,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Ring ",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -716,7 +752,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Wedding Band Radiant Edition ",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘"
  },
  {
   "brand": "boucheron",
@@ -733,7 +770,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Wedding Band",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -750,7 +788,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Clou de Paris Wedding Band",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -767,7 +806,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Wedding Band",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -784,7 +824,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Small Ring",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -801,7 +842,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Wedding Band",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -818,7 +860,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Ring ",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -835,7 +878,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Ring",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -852,7 +896,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Wedding Band",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -869,7 +914,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Clou de Paris Wedding Band",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -886,7 +932,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Small Ring",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -903,7 +950,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition large ring ",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -920,7 +968,8 @@
   "alreadyInApp": false,
   "nameEn": "Godron Platinum Small Wedding Band",
   "variant": "GODRON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘"
  },
  {
   "brand": "boucheron",
@@ -937,7 +986,8 @@
   "alreadyInApp": false,
   "nameEn": "Clou de Paris Engagement Ring",
   "variant": "QUATRE CLOU DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -954,7 +1004,8 @@
   "alreadyInApp": false,
   "nameEn": "Clou de Paris Engagement Ring",
   "variant": "QUATRE CLOU DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘"
  },
  {
   "brand": "boucheron",
@@ -971,7 +1022,8 @@
   "alreadyInApp": false,
   "nameEn": "Clou de Paris Mini Wedding Band ring",
   "variant": "QUATRE CLOU DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -988,7 +1040,8 @@
   "alreadyInApp": false,
   "nameEn": "Clou de Paris Mini Wedding Band ring",
   "variant": "QUATRE CLOU DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘"
  },
  {
   "brand": "boucheron",
@@ -1005,7 +1058,8 @@
   "alreadyInApp": false,
   "nameEn": "Clou de Paris Mini Wedding Band ring",
   "variant": "QUATRE CLOU DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -1022,7 +1076,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring S motif",
   "variant": "SERPENT BOHEME TOUT OR",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -1039,7 +1094,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring S motif",
   "variant": "SERPENT BOHEME ONYX",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -1056,7 +1112,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring XS Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -1073,7 +1130,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring XS Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -1090,7 +1148,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring XS Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -1107,7 +1166,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring S Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -1124,7 +1184,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring S Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -1141,7 +1202,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring S Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -1158,7 +1220,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring, S and XS motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -1175,7 +1238,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring, S and XS motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -1192,7 +1256,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Vintage Ring",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -1209,7 +1274,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring S Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -1226,7 +1292,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring S Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -1243,7 +1310,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Toi et Moi Ring S Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -1260,7 +1328,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Toi et Moi Ring S Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -1277,7 +1346,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème ring, multi-pattern",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -1294,7 +1364,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring, three motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -1311,7 +1382,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring, three motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -1328,7 +1400,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring L Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -1345,7 +1418,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème XL Motif Ring",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -1362,7 +1436,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème XL Motif Ring",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -1379,7 +1454,8 @@
   "alreadyInApp": false,
   "nameEn": "Vintage Serpent Bohème Ring",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -1396,7 +1472,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Vintage Two-Finger Ring",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -1413,7 +1490,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Vintage Two-Finger Ring",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -1430,7 +1508,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring S Motif",
   "variant": "SERPENT BOHEME AQUAPRASE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 아쿠아프레이즈"
  },
  {
   "brand": "boucheron",
@@ -1447,7 +1526,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème ring, 3 motifs",
   "variant": "SERPENT BOHEME AQUAPRASE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 아쿠아프레이즈"
  },
  {
   "brand": "boucheron",
@@ -1464,7 +1544,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring, S motif",
   "variant": "SERPENT BOHEME QUARTZ ROSE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -1481,7 +1562,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring, 3 motifs",
   "variant": "SERPENT BOHEME QUARTZ ROSE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -1498,7 +1580,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring, S motif",
   "variant": "SERPENT BOHEME RHODOLITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 로돌라이트 가넷"
  },
  {
   "brand": "boucheron",
@@ -1515,7 +1598,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Two-stone ring, S motifs",
   "variant": "SERPENT BOHEME RHODOLITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 로돌라이트 가넷"
  },
  {
   "brand": "boucheron",
@@ -1532,7 +1616,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring, L motif",
   "variant": "SERPENT BOHEME RHODOLITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 로돌라이트 가넷"
  },
  {
   "brand": "boucheron",
@@ -1549,7 +1634,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring, 3 Motifs",
   "variant": "SERPENT BOHEME RHODOLITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -1566,7 +1652,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring",
   "variant": "SERPENT BOHEME ONYX",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -1583,7 +1670,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring, S motif",
   "variant": "SERPENT BOHEME NACRE BLANCHE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 마더 오브 펄"
  },
  {
   "brand": "boucheron",
@@ -1600,7 +1688,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Two-stone ring, S motifs",
   "variant": "SERPENT BOHEME NACRE BLANCHE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 마더 오브 펄"
  },
  {
   "brand": "boucheron",
@@ -1617,7 +1706,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring, S motif",
   "variant": "SERPENT BOHEME MALACHITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 말라카이트"
  },
  {
   "brand": "boucheron",
@@ -1634,7 +1724,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Two-stone ring, S motifs",
   "variant": "SERPENT BOHEME MALACHITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 말라카이트"
  },
  {
   "brand": "boucheron",
@@ -1651,7 +1742,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ring, 3 Motifs",
   "variant": "SERPENT BOHEME MALACHITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드 · 말라카이트"
  },
  {
   "brand": "boucheron",
@@ -1668,7 +1760,8 @@
   "alreadyInApp": false,
   "nameEn": "Hopi, the Hummingbird Ring",
   "variant": "HOPI LE COLIBRI",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 로즈 골드 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -1685,7 +1778,8 @@
   "alreadyInApp": false,
   "nameEn": "Animaux de Collection | Cicada Ring",
   "variant": "CICADA LA CIGALE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -1702,7 +1796,8 @@
   "alreadyInApp": false,
   "nameEn": "Zarafah Ring, La Girafe ",
   "variant": "ZARAFAH LA GIRAFE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드 · 모거나이트 · 쿼츠 · 오닉스"
  },
  {
   "brand": "boucheron",
@@ -1719,7 +1814,8 @@
   "alreadyInApp": false,
   "nameEn": "Nara, the Doe Ring",
   "variant": "NARA LA BICHE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드 · 사파이어 · 오닉스"
  },
  {
   "brand": "boucheron",
@@ -1736,7 +1832,8 @@
   "alreadyInApp": false,
   "nameEn": "Nara, the Doe Ring",
   "variant": "NARA LA BICHE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 오닉스 · 사파이어"
  },
  {
   "brand": "boucheron",
@@ -1753,7 +1850,8 @@
   "alreadyInApp": false,
   "nameEn": "Fuzzy, the Leopard Cat Ring",
   "variant": "FUZZY LE CHAT-LEOPARD",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 블랙 래커 · 다이아몬드 · 투르말린 · 에메랄드"
  },
  {
   "brand": "boucheron",
@@ -1770,7 +1868,8 @@
   "alreadyInApp": false,
   "nameEn": "Fuzzy, the Leopard Cat Ring",
   "variant": "FUZZY LE CHAT-LEOPARD",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 블랙 래커 · 다이아몬드 · 에메랄드"
  },
  {
   "brand": "boucheron",
@@ -1787,7 +1886,8 @@
   "alreadyInApp": false,
   "nameEn": "Fuzzy, the Leopard Cat ring",
   "variant": "FUZZY LE CHAT-LEOPARD",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -1804,7 +1904,8 @@
   "alreadyInApp": false,
   "nameEn": "Fuzzy, the Leopard Cat ring",
   "variant": "FUZZY LE CHAT-LEOPARD",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -1821,7 +1922,8 @@
   "alreadyInApp": false,
   "nameEn": "Wladimir, the Cat ring",
   "variant": "WLADIMIR",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 핑크 래커 · 다이아몬드 · 마더 오브 펄 · 쿼츠 · 차보라이트 가넷 · 사파이어"
  },
  {
   "brand": "boucheron",
@@ -1838,7 +1940,8 @@
   "alreadyInApp": false,
   "nameEn": "Wladimir the cat ring",
   "variant": "WLADIMIR",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 핑크 래커 · 다이아몬드 · 차보라이트 가넷 · 마더 오브 펄 · 쿼츠 · 사파이어"
  },
  {
   "brand": "boucheron",
@@ -1855,7 +1958,8 @@
   "alreadyInApp": false,
   "nameEn": "Wladimir, the Cat Ring",
   "variant": "WLADIMIR",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 차보라이트 가넷 · 사파이어 · 쿼츠 · 마더 오브 펄"
  },
  {
   "brand": "boucheron",
@@ -1872,7 +1976,8 @@
   "alreadyInApp": false,
   "nameEn": "Wladimir, the Cat ring",
   "variant": "WLADIMIR",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 탄자나이트 · 사파이어 · 마더 오브 펄 · 쿼츠"
  },
  {
   "brand": "boucheron",
@@ -1889,7 +1994,8 @@
   "alreadyInApp": false,
   "nameEn": "Animaux de Collection | Panda Ring",
   "variant": "BILADOM LE PANDA",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -1906,7 +2012,8 @@
   "alreadyInApp": false,
   "nameEn": "Le Zèbre Ring",
   "variant": "ZEBRA LE ZEBRE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드 · 오닉스"
  },
  {
   "brand": "boucheron",
@@ -1923,7 +2030,8 @@
   "alreadyInApp": false,
   "nameEn": "Kaa ring",
   "variant": "KAA LE SERPENT",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 루벨라이트"
  },
  {
   "brand": "boucheron",
@@ -1940,7 +2048,8 @@
   "alreadyInApp": false,
   "nameEn": "The Snake Ring",
   "variant": "KAA LE SERPENT",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 시트린"
  },
  {
   "brand": "boucheron",
@@ -1957,7 +2066,8 @@
   "alreadyInApp": false,
   "nameEn": "Meisa, The Chickadee Ring",
   "variant": "MEISA LA MESANGE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드 · 오닉스 · 사파이어"
  },
  {
   "brand": "boucheron",
@@ -1974,7 +2084,8 @@
   "alreadyInApp": false,
   "nameEn": "Meisa, the Chickadee ring",
   "variant": "MEISA LA MESANGE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 탄자나이트 · 사파이어 · 차보라이트 가넷 · 오닉스 · 라피스 라줄리"
  },
  {
   "brand": "boucheron",
@@ -1991,7 +2102,8 @@
   "alreadyInApp": false,
   "nameEn": "Le Toucan Ring",
   "variant": "TOUCAN",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 멀티컬러 래커 · 다이아몬드 · 사파이어 · 오닉스"
  },
  {
   "brand": "boucheron",
@@ -2008,7 +2120,8 @@
   "alreadyInApp": false,
   "nameEn": "Chinha, the eagle ring",
   "variant": "CHINHA LAIGLE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 탄자나이트 · 사파이어"
  },
  {
   "brand": "boucheron",
@@ -2025,7 +2138,8 @@
   "alreadyInApp": false,
   "nameEn": "Panda Roux Ring",
   "variant": "LE PANDA ROUX",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -2042,7 +2156,8 @@
   "alreadyInApp": false,
   "nameEn": "Wladimir the cat Ring",
   "variant": "WLADIMIR",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 핑크 래커"
  },
  {
   "brand": "boucheron",
@@ -2059,7 +2174,8 @@
   "alreadyInApp": false,
   "nameEn": "Ourse Ring",
   "variant": "OURS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -2076,7 +2192,8 @@
   "alreadyInApp": false,
   "nameEn": "Papillon de Nuit Ring",
   "variant": "PAPILLON DE NUIT",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -2093,7 +2210,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon ring",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -2110,7 +2228,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon Small Ring",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2127,7 +2246,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon ring",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -2144,7 +2264,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon ring",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -2161,7 +2282,8 @@
   "alreadyInApp": false,
   "nameEn": "Lierre de Paris Ring",
   "variant": "LIERRE DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -2178,7 +2300,8 @@
   "alreadyInApp": false,
   "nameEn": "Lierre de Paris Two-Finger Ring",
   "variant": "LIERRE DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -2195,7 +2318,8 @@
   "alreadyInApp": false,
   "nameEn": "Lierre de Paris Ring",
   "variant": "LIERRE DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -2212,7 +2336,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon ring",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -2229,7 +2354,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon Large Ring",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2246,7 +2372,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon large ring",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2263,7 +2390,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon small ring",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2280,7 +2408,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon Large Ring",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2297,7 +2426,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon ring",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 티타늄"
  },
  {
   "brand": "boucheron",
@@ -2314,7 +2444,8 @@
   "alreadyInApp": false,
   "nameEn": "Pivoine Engagement Ring",
   "variant": "PIVOINE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2331,7 +2462,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré Ring",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2348,7 +2480,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré Engagement Ring",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2365,7 +2498,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré Solitaire",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -2382,7 +2516,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré Solitaire",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2399,7 +2534,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré Ring",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드 · 모거나이트"
  },
  {
   "brand": "boucheron",
@@ -2416,7 +2552,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré Ring",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드 · 아쿠아마린"
  },
  {
   "brand": "boucheron",
@@ -2433,7 +2570,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré Ring",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드 · 투르말린"
  },
  {
   "brand": "boucheron",
@@ -2450,7 +2588,8 @@
   "alreadyInApp": false,
   "nameEn": "Pont de Paris Wedding Band",
   "variant": "PONT DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘"
  },
  {
   "brand": "boucheron",
@@ -2467,7 +2606,8 @@
   "alreadyInApp": false,
   "nameEn": "Pont de Paris Engagement ring",
   "variant": "PONT DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2484,7 +2624,8 @@
   "alreadyInApp": false,
   "nameEn": "Pont de Paris Wedding Band",
   "variant": "PONT DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2501,7 +2642,8 @@
   "alreadyInApp": false,
   "nameEn": "Etoile de Paris Engagement Ring",
   "variant": "Etoile de Paris",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2518,7 +2660,8 @@
   "alreadyInApp": false,
   "nameEn": "Facette Wedding Band",
   "variant": "FACETTE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2535,7 +2678,8 @@
   "alreadyInApp": false,
   "nameEn": "Facette Wedding Band",
   "variant": "FACETTE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2552,7 +2696,8 @@
   "alreadyInApp": false,
   "nameEn": "Facette Engagement Ring",
   "variant": "FACETTE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2569,7 +2714,8 @@
   "alreadyInApp": false,
   "nameEn": "Facette Engagement Ring",
   "variant": "FACETTE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2586,7 +2732,8 @@
   "alreadyInApp": false,
   "nameEn": "Beloved Engagement Ring",
   "variant": "BELOVED",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2603,7 +2750,8 @@
   "alreadyInApp": false,
   "nameEn": "Beloved Engagement Ring",
   "variant": "BELOVED",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2620,7 +2768,8 @@
   "alreadyInApp": false,
   "nameEn": "Beloved Wedding Band",
   "variant": "BELOVED",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2637,7 +2786,8 @@
   "alreadyInApp": false,
   "nameEn": "Beloved Engagement Ring",
   "variant": "BELOVED",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2654,7 +2804,8 @@
   "alreadyInApp": false,
   "nameEn": "Beloved Wedding Band",
   "variant": "BELOVED",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2671,7 +2822,8 @@
   "alreadyInApp": false,
   "nameEn": "Godron Yellow Gold Wedding Band",
   "variant": "GODRON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -2688,7 +2840,8 @@
   "alreadyInApp": false,
   "nameEn": "Epure wedding band",
   "variant": "EPURE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2705,7 +2858,8 @@
   "alreadyInApp": false,
   "nameEn": "Epure small wedding band",
   "variant": "EPURE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -2722,7 +2876,8 @@
   "alreadyInApp": false,
   "nameEn": "Epure small wedding band",
   "variant": "EPURE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -2739,7 +2894,8 @@
   "alreadyInApp": false,
   "nameEn": "Epure small wedding band",
   "variant": "EPURE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2756,7 +2912,8 @@
   "alreadyInApp": false,
   "nameEn": "Epure small wedding band",
   "variant": "EPURE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2773,7 +2930,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Wedding Band",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2790,7 +2948,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique wedding band ",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 화이트 골드 · 옐로우 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2807,7 +2966,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre White Edition Wedding Band  ",
   "variant": "QUATRE WHITE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 화이트 세라믹"
  },
  {
   "brand": "boucheron",
@@ -2824,7 +2984,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre White Edition Wedding Band  ",
   "variant": "QUATRE WHITE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 화이트 골드 · 화이트 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2841,7 +3002,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Black Edition Wedding Band",
   "variant": "QUATRE BLACK EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2858,7 +3020,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Wedding Band ",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2875,7 +3038,8 @@
   "alreadyInApp": true,
   "nameEn": "Quatre Black Edition Wedding Band",
   "variant": "QUATRE BLACK EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 PVD"
  },
  {
   "brand": "boucheron",
@@ -2892,7 +3056,8 @@
   "alreadyInApp": false,
   "nameEn": "Facette Small Wedding Band",
   "variant": "FACETTE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘"
  },
  {
   "brand": "boucheron",
@@ -2909,7 +3074,8 @@
   "alreadyInApp": true,
   "nameEn": "Quatre Classique wedding band",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 옐로우 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -2926,7 +3092,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Wedding Band ",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -2943,7 +3110,8 @@
   "alreadyInApp": false,
   "nameEn": "Godron Platinum Wedding Band ",
   "variant": "GODRON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘"
  },
  {
   "brand": "boucheron",
@@ -2960,7 +3128,8 @@
   "alreadyInApp": false,
   "nameEn": "Clou de Paris Platinum Wedding Band",
   "variant": "QUATRE CLOU DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘"
  },
  {
   "brand": "boucheron",
@@ -2977,7 +3146,8 @@
   "alreadyInApp": false,
   "nameEn": "Clou de Paris Yellow Gold Wedding Band",
   "variant": "QUATRE CLOU DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -2994,7 +3164,8 @@
   "alreadyInApp": false,
   "nameEn": "Epure Small Wedding Band",
   "variant": "EPURE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘"
  },
  {
   "brand": "boucheron",
@@ -3011,7 +3182,8 @@
   "alreadyInApp": false,
   "nameEn": "Facette yellow gold Wedding Band",
   "variant": "FACETTE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -3028,7 +3200,8 @@
   "alreadyInApp": false,
   "nameEn": "Facette Pink Gold Wedding Band ",
   "variant": "FACETTE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3045,7 +3218,8 @@
   "alreadyInApp": false,
   "nameEn": "Facette Platinum Wedding Band",
   "variant": "FACETTE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3062,7 +3236,8 @@
   "alreadyInApp": false,
   "nameEn": "Godron Pink Gold Wedding Band",
   "variant": "GODRON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -3079,7 +3254,8 @@
   "alreadyInApp": false,
   "nameEn": "Flèche Ring",
   "variant": "FLECHE DU TEMPS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -3096,7 +3272,8 @@
   "alreadyInApp": false,
   "nameEn": "Flèche Ring",
   "variant": "FLECHE DU TEMPS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -3113,7 +3290,8 @@
   "alreadyInApp": false,
   "nameEn": "Facette Engagement Ring",
   "variant": "FACETTE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3130,7 +3308,8 @@
   "alreadyInApp": false,
   "nameEn": "Hopi, the hummingbird ring",
   "variant": "HOPI LE COLIBRI",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 로즈 골드 · 다이아몬드 · 모거나이트 · 사파이어"
  },
  {
   "brand": "boucheron",
@@ -3147,7 +3326,8 @@
   "alreadyInApp": false,
   "nameEn": "Facette Platinum Wedding Band",
   "variant": "FACETTE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "플래티넘"
  },
  {
   "brand": "boucheron",
@@ -3164,7 +3344,8 @@
   "alreadyInApp": false,
   "nameEn": "Clou de Paris Pink Gold  Wedding Band",
   "variant": "QUATRE CLOU DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -3181,7 +3362,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Pendant, S motif",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 옐로우 골드 · 로즈 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3198,7 +3380,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique mini ring pendant",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 옐로우 골드 · 로즈 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3215,7 +3398,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Pendant, S Motif",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -3232,7 +3416,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Tie Necklace, small model ",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3249,7 +3434,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Pendant",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -3266,7 +3452,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Tie Necklace, large model ",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3283,7 +3470,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Necklace ",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -3301,7 +3489,7 @@
   "nameEn": "Quatre Classique Pendant, large model ",
   "variant": "QUATRE CLASSIQUE",
   "jpSource": "boucheron.com/ja_jp",
-  "material": "18K 옐로우 골드 · 로즈 골드 · 화이트 골드 · 브라운 PVD · 다이아몬드"
+  "material": "옐로우 골드 · 로즈 골드 · 화이트 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3318,7 +3506,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Pendant, XS motif",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 옐로우 골드 · 로즈 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3335,7 +3524,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Mini Pendant",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -3352,7 +3542,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Mini Pendant",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3369,7 +3560,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Grosgrain Pendant",
   "variant": "QUATRE GROSGRAIN",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -3386,7 +3578,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Grosgrain Pendant",
   "variant": "QUATRE GROSGRAIN",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -3403,7 +3596,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Short Necklace",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -3420,7 +3614,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Short Necklace",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -3437,7 +3632,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Short Necklace",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -3454,7 +3650,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Necklace",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -3471,7 +3668,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Multi-wear Necklace",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -3488,7 +3686,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Short Necklace, Large Model",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -3505,7 +3704,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre White Edition Pendant, Large Model",
   "variant": "QUATRE WHITE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 화이트 세라믹"
  },
  {
   "brand": "boucheron",
@@ -3522,7 +3722,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre White Edition Pendant, S Motif",
   "variant": "QUATRE WHITE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 화이트 세라믹"
  },
  {
   "brand": "boucheron",
@@ -3539,7 +3740,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre White Edition Mini Ring Pendant",
   "variant": "QUATRE WHITE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 화이트 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3556,7 +3758,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre White Edition Tie Necklace, Small Model ",
   "variant": "QUATRE WHITE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 화이트 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3573,7 +3776,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre White Edition Tie Necklace, large model",
   "variant": "QUATRE WHITE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 화이트 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3590,7 +3794,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Black Edition tie necklace, small model",
   "variant": "QUATRE BLACK EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 PVD"
  },
  {
   "brand": "boucheron",
@@ -3608,7 +3813,7 @@
   "nameEn": "Quatre Black Edition Pendant, large model ",
   "variant": "QUATRE BLACK EDITION",
   "jpSource": "boucheron.com/ja_jp",
-  "material": "18K 화이트 골드 · 블랙 PVD · 다이아몬드"
+  "material": "화이트 골드 · 블랙 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3625,7 +3830,8 @@
   "alreadyInApp": true,
   "nameEn": "Quatre Black Edition Pendant, S Motif",
   "variant": "QUATRE BLACK EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 PVD"
  },
  {
   "brand": "boucheron",
@@ -3642,7 +3848,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Blue Edition Pendant, S Motif",
   "variant": "QUATRE BLUE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 블루 세라믹"
  },
  {
   "brand": "boucheron",
@@ -3659,7 +3866,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Blue Edition Mini Ring Pendant",
   "variant": "QUATRE BLUE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 로즈 골드 · 화이트 골드 · 블루 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3676,7 +3884,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Blue Edition Tie Necklace, Small Model ",
   "variant": "QUATRE BLUE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 로즈 골드 · 화이트 골드 · 블루 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3693,7 +3902,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Blue Edition Tie Necklace, large model",
   "variant": "QUATRE BLUE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 블루 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3710,7 +3920,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Double White Edition Pendant, large model",
   "variant": "QUATRE DOUBLE WHITE  EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 화이트 세라믹"
  },
  {
   "brand": "boucheron",
@@ -3727,7 +3938,8 @@
   "alreadyInApp": false,
   "nameEn": "Double White Edition Pendant",
   "variant": "QUATRE DOUBLE WHITE  EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 화이트 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3744,7 +3956,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Double White Edition tie necklace, small model",
   "variant": "QUATRE DOUBLE WHITE  EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 화이트 세라믹"
  },
  {
   "brand": "boucheron",
@@ -3761,7 +3974,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Necklace",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -3778,7 +3992,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Necklace",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 가죽 · 새틴 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3795,7 +4010,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Necklace",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -3812,7 +4028,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Necklace",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -3829,7 +4046,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Solarité pendant, XS motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -3846,7 +4064,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Solarité Pendant",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -3863,7 +4082,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant XS motif",
   "variant": "SERPENT BOHEME ONYX",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -3880,7 +4100,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant XS motif",
   "variant": "SERPENT BOHEME TOUT OR",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -3897,7 +4118,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant 3 motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -3914,7 +4136,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant, XS, S and M Motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -3931,7 +4154,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Necklace 9 motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -3948,7 +4172,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Vintage Pendant",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -3965,7 +4190,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Solarité Necklace",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -3982,7 +4208,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Necklace",
   "variant": "SERPENT BOHEME ONYX",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -3999,7 +4226,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Necklace XL motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -4016,7 +4244,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Vintage Pendant",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -4033,7 +4262,8 @@
   "alreadyInApp": false,
   "nameEn": "Vintage Serpent Bohème Pendant",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -4050,7 +4280,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant, XS motif ",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -4067,7 +4298,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant, XS motif ",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -4084,7 +4316,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant, XS motif ",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -4101,7 +4334,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème pendant S Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -4118,7 +4352,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème pendant S Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -4135,7 +4370,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème pendant S Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -4152,7 +4388,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant, M motif ",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4169,7 +4406,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant, M motif ",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4186,7 +4424,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème long necklace L Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4203,7 +4442,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème long necklace L Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4220,7 +4460,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème choker",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4237,7 +4478,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Necklace, Multi-Motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -4254,7 +4496,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Vintage Link Necklace",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -4271,7 +4514,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Vintage Necklace",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -4288,7 +4532,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Necklace XXL Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -4305,7 +4550,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème necklace, XL motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -4322,7 +4568,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Vintage Necklace",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -4339,7 +4586,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème necklace Motif XXL",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4356,7 +4604,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème necklace XXL Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4373,7 +4622,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Necklace XXL Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4390,7 +4640,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Solarité Necklace, 35 motifs ",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4407,7 +4658,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Solarité Necklace, Multi-motifs ",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4424,7 +4676,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Solarité Necklace, Multi-motifs ",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4441,7 +4694,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Solarité Necklace, Multi-motifs ",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4458,7 +4712,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Necklace, 31 M motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4475,7 +4730,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Necklace, 31 M motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4492,7 +4748,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème necklace, 23 motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4509,7 +4766,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème necklace, 23 motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4526,7 +4784,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème necklace, 23 motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4543,7 +4802,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Solarité necklace",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -4560,7 +4820,8 @@
   "alreadyInApp": false,
   "nameEn": "Long necklace Serpent Bohème",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4577,7 +4838,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Boheme Pompon Necklace",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4594,7 +4856,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Boheme Pompon Necklace",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -4611,7 +4874,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant, XS motif ",
   "variant": "SERPENT BOHEME NACRE BLANCHE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드 · 마더 오브 펄"
  },
  {
   "brand": "boucheron",
@@ -4628,7 +4892,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant, S motif ",
   "variant": "SERPENT BOHEME NACRE BLANCHE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 마더 오브 펄"
  },
  {
   "brand": "boucheron",
@@ -4645,7 +4910,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant, M motif",
   "variant": "SERPENT BOHEME NACRE BLANCHE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 마더 오브 펄"
  },
  {
   "brand": "boucheron",
@@ -4662,7 +4928,8 @@
   "alreadyInApp": false,
   "nameEn": "SERPENT BOHÈME PENDANT, S MOTIF",
   "variant": "SERPENT BOHEME NACRE ROSE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 마더 오브 펄"
  },
  {
   "brand": "boucheron",
@@ -4679,7 +4946,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant, XS motif",
   "variant": "SERPENT BOHEME QUARTZ ROSE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -4696,7 +4964,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant, XS motif ",
   "variant": "SERPENT BOHEME RHODOLITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드 · 로돌라이트 가넷"
  },
  {
   "brand": "boucheron",
@@ -4713,7 +4982,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant, S motif",
   "variant": "SERPENT BOHEME RHODOLITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 로돌라이트 가넷"
  },
  {
   "brand": "boucheron",
@@ -4730,7 +5000,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant, XS motif ",
   "variant": "SERPENT BOHEME AQUAPRASE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 아쿠아프레이즈"
  },
  {
   "brand": "boucheron",
@@ -4747,7 +5018,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant, S motif",
   "variant": "SERPENT BOHEME MALACHITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 말라카이트"
  },
  {
   "brand": "boucheron",
@@ -4764,7 +5036,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Long Necklace, 16 motifs",
   "variant": "SERPENT BOHEME AQUAPRASE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 아쿠아프레이즈"
  },
  {
   "brand": "boucheron",
@@ -4781,7 +5054,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Long Necklace, 16 motifs",
   "variant": "SERPENT BOHEME RHODOLITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드 · 로돌라이트 가넷"
  },
  {
   "brand": "boucheron",
@@ -4798,7 +5072,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Long Necklace, 16 motifs",
   "variant": "SERPENT BOHEME MALACHITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드 · 말라카이트"
  },
  {
   "brand": "boucheron",
@@ -4815,7 +5090,8 @@
   "alreadyInApp": false,
   "nameEn": "Hopi, the Hummingbird Pendant ",
   "variant": "HOPI LE COLIBRI",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 로즈 골드 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -4832,7 +5108,8 @@
   "alreadyInApp": false,
   "nameEn": "Hopi, the Hummingbird Necklace",
   "variant": "HOPI LE COLIBRI",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 모거나이트 · 사파이어 · 락 크리스탈"
  },
  {
   "brand": "boucheron",
@@ -4849,7 +5126,8 @@
   "alreadyInApp": false,
   "nameEn": "Fuzzy, the Leopard Cat Necklace",
   "variant": "FUZZY LE CHAT-LEOPARD",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -4866,7 +5144,8 @@
   "alreadyInApp": false,
   "nameEn": "Fuzzy, the Leopard Cat pendant",
   "variant": "FUZZY LE CHAT-LEOPARD",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 블랙 래커 · 다이아몬드 · 에메랄드"
  },
  {
   "brand": "boucheron",
@@ -4883,7 +5162,8 @@
   "alreadyInApp": false,
   "nameEn": "Fuzzy, the Leopard Cat pendant",
   "variant": "FUZZY LE CHAT-LEOPARD",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -4900,7 +5180,8 @@
   "alreadyInApp": false,
   "nameEn": "Wladimir, the Cat pendant",
   "variant": "WLADIMIR",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 핑크 래커 · 다이아몬드 · 마노 · 차보라이트 가넷 · 사파이어"
  },
  {
   "brand": "boucheron",
@@ -4917,7 +5198,8 @@
   "alreadyInApp": false,
   "nameEn": "Wladimir, the Cat pendant",
   "variant": "WLADIMIR",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 핑크 래커 · 다이아몬드 · 차보라이트 가넷 · 마노 · 사파이어"
  },
  {
   "brand": "boucheron",
@@ -4934,7 +5216,8 @@
   "alreadyInApp": false,
   "nameEn": "Wladimir the cat necklace",
   "variant": "WLADIMIR",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 핑크 래커 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -4951,7 +5234,8 @@
   "alreadyInApp": false,
   "nameEn": "Wladimir, the Cat necklace",
   "variant": "WLADIMIR",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 진주 · 탄자나이트 · 사파이어 · 마더 오브 펄 · 쿼츠"
  },
  {
   "brand": "boucheron",
@@ -4968,7 +5252,8 @@
   "alreadyInApp": false,
   "nameEn": "Wolf Necklace",
   "variant": "LOUP",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드 · 에메랄드 · 말라카이트 · 오닉스"
  },
  {
   "brand": "boucheron",
@@ -4985,7 +5270,8 @@
   "alreadyInApp": false,
   "nameEn": "Meisa, The Chickadee Pendant",
   "variant": "MEISA LA MESANGE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드 · 오닉스 · 사파이어"
  },
  {
   "brand": "boucheron",
@@ -5002,7 +5288,8 @@
   "alreadyInApp": false,
   "nameEn": "Animaux de Collection | Cicada Pendant",
   "variant": "CICADA LA CIGALE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -5019,7 +5306,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon Pendant",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -5036,7 +5324,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon Pendant",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5053,7 +5342,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon Pendant",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -5070,7 +5360,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon small pendant",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5087,7 +5378,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon necklace",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -5104,7 +5396,8 @@
   "alreadyInApp": false,
   "nameEn": "Flèche choker",
   "variant": "FLECHE DU TEMPS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5121,7 +5414,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon necklace, medium model",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5138,7 +5432,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon necklace ",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5155,7 +5450,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon Pendant",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5172,7 +5468,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon necklace ",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -5189,7 +5486,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon pendant",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 로즈 골드 · 다이아몬드 · 모거나이트"
  },
  {
   "brand": "boucheron",
@@ -5206,7 +5504,8 @@
   "alreadyInApp": false,
   "nameEn": "Necklace Plume de Paon",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 티타늄 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5223,7 +5522,8 @@
   "alreadyInApp": false,
   "nameEn": "Lierre de Paris Necklace",
   "variant": "LIERRE DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5240,7 +5540,8 @@
   "alreadyInApp": false,
   "nameEn": "Lierre de Paris Necklace",
   "variant": "LIERRE DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -5257,7 +5558,8 @@
   "alreadyInApp": false,
   "nameEn": "Lierre de Paris Pendant",
   "variant": "LIERRE DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -5274,7 +5576,8 @@
   "alreadyInApp": false,
   "nameEn": "Lierre de Paris Necklace",
   "variant": "LIERRE DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5291,7 +5594,8 @@
   "alreadyInApp": false,
   "nameEn": "Pompon Pendant",
   "variant": "POMPON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5308,7 +5612,8 @@
   "alreadyInApp": false,
   "nameEn": "Etoile de Paris Pendant",
   "variant": "Etoile de Paris",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -5325,7 +5630,8 @@
   "alreadyInApp": false,
   "nameEn": "Pivoine Pendant",
   "variant": "PIVOINE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -5342,7 +5648,8 @@
   "alreadyInApp": false,
   "nameEn": "Pompon Necklace",
   "variant": "POMPON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5359,7 +5666,8 @@
   "alreadyInApp": false,
   "nameEn": "Pompon Necklace",
   "variant": "POMPON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5376,7 +5684,8 @@
   "alreadyInApp": false,
   "nameEn": "Pompon Necklace",
   "variant": "POMPON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 진주 · 마더 오브 펄"
  },
  {
   "brand": "boucheron",
@@ -5393,7 +5702,8 @@
   "alreadyInApp": false,
   "nameEn": "Pompon Necklace",
   "variant": "POMPON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5410,7 +5720,8 @@
   "alreadyInApp": false,
   "nameEn": "Pompon Necklace",
   "variant": "POMPON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드 · 오닉스"
  },
  {
   "brand": "boucheron",
@@ -5427,7 +5738,8 @@
   "alreadyInApp": false,
   "nameEn": "Delilah Necklace",
   "variant": "DELILAH",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5444,7 +5756,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré Pendant",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5461,7 +5774,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré pendant",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드 · 아쿠아마린"
  },
  {
   "brand": "boucheron",
@@ -5478,7 +5792,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré pendant",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드 · 모거나이트"
  },
  {
   "brand": "boucheron",
@@ -5495,7 +5810,8 @@
   "alreadyInApp": false,
   "nameEn": "Rivière Vendôme Necklace",
   "variant": "RIVIERE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -5512,7 +5828,8 @@
   "alreadyInApp": false,
   "nameEn": "Rivière Vendôme Necklace",
   "variant": "RIVIERE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 락 크리스탈"
  },
  {
   "brand": "boucheron",
@@ -5529,7 +5846,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré Necklace",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5546,7 +5864,8 @@
   "alreadyInApp": false,
   "nameEn": "Soleil Radiant Necklace",
   "variant": "SOLEIL RADIANT",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5563,7 +5882,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Argentique Necklace",
   "variant": "VENDOME ARGENTIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 오닉스 · 마더 오브 펄"
  },
  {
   "brand": "boucheron",
@@ -5580,7 +5900,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Chromatique Necklace",
   "variant": "VENDOME CHROMATIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 옐로우 골드 · 다이아몬드 · 사파이어 · 마노 · 마더 오브 펄"
  },
  {
   "brand": "boucheron",
@@ -5597,7 +5918,8 @@
   "alreadyInApp": false,
   "nameEn": "Panda Pendant",
   "variant": "BILADOM LE PANDA",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -5614,7 +5936,8 @@
   "alreadyInApp": false,
   "nameEn": "Papillon de Nuit Pendant",
   "variant": "PAPILLON DE NUIT",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -5631,7 +5954,8 @@
   "alreadyInApp": false,
   "nameEn": "Flèche Pendant",
   "variant": "FLECHE DU TEMPS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -5648,7 +5972,8 @@
   "alreadyInApp": false,
   "nameEn": "Flèche short necklace",
   "variant": "FLECHE DU TEMPS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -5665,7 +5990,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron, triple wrap ",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -5682,7 +6008,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron, triple wrap ",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5699,7 +6026,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron, triple wrap ",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5716,7 +6044,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron, triple wrap ",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -5733,7 +6062,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron, triple wrap ",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5750,7 +6080,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron, triple wrap ",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5767,7 +6098,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron long necklace",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -5784,7 +6116,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron long necklace",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5801,7 +6134,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron long necklace",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5818,7 +6152,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron long necklace",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -5835,7 +6170,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron long necklace",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5852,7 +6188,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron long necklace",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -5869,7 +6206,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Short Necklace",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "vca",
@@ -16585,7 +16923,8 @@
   "fetchedAt": "2026-12-26T21:49:16+09:00",
   "alreadyInApp": false,
   "sku": "351090",
-  "jpSource": "bulgari.com/ja-jp"
+  "jpSource": "bulgari.com/ja-jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "bvlgari",
@@ -17459,7 +17798,8 @@
   "fetchedAt": "2026-12-26T21:49:16+09:00",
   "alreadyInApp": false,
   "sku": "360472",
-  "jpSource": "bulgari.com/ja-jp"
+  "jpSource": "bulgari.com/ja-jp",
+  "material": "로즈 골드 · 다이아몬드 · 오닉스"
  },
  {
   "brand": "bvlgari",
@@ -17728,7 +18068,8 @@
   "fetchedAt": "2026-12-26T21:49:16+09:00",
   "alreadyInApp": false,
   "sku": "355354",
-  "jpSource": "bulgari.com/ja-jp"
+  "jpSource": "bulgari.com/ja-jp",
+  "material": "화이트 골드 · 다이아몬드 · 에메랄드 · 사파이어"
  },
  {
   "brand": "bvlgari",
@@ -17793,7 +18134,8 @@
   "fetchedAt": "2026-12-26T21:49:16+09:00",
   "alreadyInApp": false,
   "sku": "348165",
-  "jpSource": "bulgari.com/ja-jp"
+  "jpSource": "bulgari.com/ja-jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "bvlgari",
@@ -17909,7 +18251,8 @@
   "source": "bulgari.com/ko-kr",
   "fetchedAt": "2026-12-26T21:49:16+09:00",
   "alreadyInApp": false,
-  "sku": "361412"
+  "sku": "361412",
+  "material": "로즈 골드 · 다이아몬드 · 탄자나이트 · 사파이어 · 말라카이트"
  },
  {
   "brand": "bvlgari",
@@ -33506,7 +33849,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Hoop Earrings",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -33523,7 +33867,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Studs",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -33540,7 +33885,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Grosgrain Studs",
   "variant": "QUATRE GROSGRAIN",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -33558,7 +33904,7 @@
   "nameEn": "Quatre Grosgrain Studs",
   "variant": "QUATRE GROSGRAIN",
   "jpSource": "boucheron.com/ja_jp",
-  "material": "18K 옐로우 골드"
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -33575,7 +33921,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Hoop Earrings",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -33592,7 +33939,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Hoop Earrings",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -33609,7 +33957,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Hoop Earrings",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -33626,7 +33975,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Hoop Earrings",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -33643,7 +33993,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Hoop Earrings, large model",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -33660,7 +34011,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Pendant Earrings",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -33677,7 +34029,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Clip Earring, small model",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -33694,7 +34047,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Clip Earring",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -33711,7 +34065,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Black Edition Clip Earring",
   "variant": "QUATRE BLACK EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -33728,7 +34083,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre White Edition Clip Earring",
   "variant": "QUATRE WHITE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 화이트 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -33745,7 +34101,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre White Edition Hoop Earrings",
   "variant": "QUATRE WHITE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 화이트 세라믹 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -33762,7 +34119,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Hoop Earrings",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -33779,7 +34137,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Hoop Earrings",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -33796,7 +34155,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Earrings",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -33813,7 +34173,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Double White Edition clip earring",
   "variant": "QUATRE DOUBLE WHITE  EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 화이트 세라믹"
  },
  {
   "brand": "boucheron",
@@ -33830,7 +34191,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Clip Earring",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -33847,7 +34209,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Mini Ring Clip Earring",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -33864,7 +34227,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Single Clip Earring",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -33881,7 +34245,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Clou de Paris Clip Earring",
   "variant": "QUATRE CLOU DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -33898,7 +34263,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Grosgrain Clip Earring",
   "variant": "QUATRE GROSGRAIN",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -33915,7 +34281,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Asymmetrical stud earrings S XS motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -33932,7 +34299,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant Earrings, XS, S and M Motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -33949,7 +34317,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant earrings",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -33966,7 +34335,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Asymmetrical Ear Clips",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -33983,7 +34353,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Solarité Stud Earring, 4 Motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34000,7 +34371,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Ear Studs XS Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34017,7 +34389,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème ear studs XS Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34034,7 +34407,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Stud earrings",
   "variant": "SERPENT BOHEME TOUT OR",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -34051,7 +34425,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Earstuds XS Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34068,7 +34443,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème ear studs S Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34085,7 +34461,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème ear studs S Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34102,7 +34479,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Stud earring S and XS motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34119,7 +34497,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Stud Earring S and XS Motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34136,7 +34515,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Vintage Stud Earrings",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -34153,7 +34533,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème stud earrings, 3 motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34170,7 +34551,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème stud earrings, 3 motifs",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34187,7 +34569,8 @@
   "alreadyInApp": false,
   "nameEn": "Vintage Serpent Bohème Earrings",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -34204,7 +34587,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Earrings, S Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34221,7 +34605,8 @@
   "alreadyInApp": false,
   "nameEn": "SERPENT BOHÈME SLEEPERS, M MOTIF",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34238,7 +34623,8 @@
   "alreadyInApp": false,
   "nameEn": "SERPENT BOHÈME SLEEPERS, M MOTIF",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34255,7 +34641,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Sleepers L Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34272,7 +34659,8 @@
   "alreadyInApp": false,
   "nameEn": "SERPENT BOHÈME EAR CLIPS, L MOTIF",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34289,7 +34677,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Vintage Hoop Earrings",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -34306,7 +34695,8 @@
   "alreadyInApp": false,
   "nameEn": "Vintage Serpent Bohème Hoop Earrings",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -34323,7 +34713,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Solarité Multi-motif Hoop Earrings",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34340,7 +34731,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Solarité hoop earrings, multi design",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -34357,7 +34749,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Solarité Asymmetrical Stud Earring",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34374,7 +34767,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Hoop Earrings, S motifs ",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34391,7 +34785,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant Earrings",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34408,7 +34803,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Sleepers",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34425,7 +34821,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Sleepers, XL Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34442,7 +34839,8 @@
   "alreadyInApp": false,
   "nameEn": "SERPENT BOHÈME PENDANT EARRINGS, XS AND L MOTIFS",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34459,7 +34857,8 @@
   "alreadyInApp": false,
   "nameEn": "SERPENT BOHÈME PENDANT EARRINGS, XS AND L MOTIFS",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34476,7 +34875,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Single stud earring double motif",
   "variant": "SERPENT BOHEME ONYX",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -34493,7 +34893,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème single stud earring, S and XS motifs",
   "variant": "SERPENT BOHEME AQUAPRASE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 아쿠아프레이즈"
  },
  {
   "brand": "boucheron",
@@ -34510,7 +34911,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant Earrings, XS and L motifs",
   "variant": "SERPENT BOHEME AQUAPRASE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 아쿠아프레이즈"
  },
  {
   "brand": "boucheron",
@@ -34527,7 +34929,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Stud earring S and XS motifs",
   "variant": "SERPENT BOHEME RHODOLITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드 · 로돌라이트 가넷"
  },
  {
   "brand": "boucheron",
@@ -34544,7 +34947,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Sleepers L Motif",
   "variant": "SERPENT BOHEME RHODOLITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 로돌라이트 가넷"
  },
  {
   "brand": "boucheron",
@@ -34561,7 +34965,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant Earrings, XS and L motifs",
   "variant": "SERPENT BOHEME RHODOLITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드 · 로돌라이트 가넷"
  },
  {
   "brand": "boucheron",
@@ -34578,7 +34983,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Stud earring S and XS motifs",
   "variant": "SERPENT BOHEME NACRE BLANCHE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드 · 마더 오브 펄"
  },
  {
   "brand": "boucheron",
@@ -34595,7 +35001,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Pendant Earrings, XS and L motifs",
   "variant": "SERPENT BOHEME MALACHITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드 · 말라카이트"
  },
  {
   "brand": "boucheron",
@@ -34612,7 +35019,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème single Stud earring, S and XS motifs",
   "variant": "SERPENT BOHEME QUARTZ ROSE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -34629,7 +35037,8 @@
   "alreadyInApp": false,
   "nameEn": "Hopi, the Hummingbird Sleepers ",
   "variant": "HOPI LE COLIBRI",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 로즈 골드 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -34646,7 +35055,8 @@
   "alreadyInApp": false,
   "nameEn": "Hopi, the Hummingbird Pendant Earrings ",
   "variant": "HOPI LE COLIBRI",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 모거나이트 · 사파이어 · 락 크리스탈"
  },
  {
   "brand": "boucheron",
@@ -34663,7 +35073,8 @@
   "alreadyInApp": false,
   "nameEn": "Fuzzy, the Leopard Cat stud earrings",
   "variant": "FUZZY LE CHAT-LEOPARD",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 블랙 래커 · 다이아몬드 · 에메랄드"
  },
  {
   "brand": "boucheron",
@@ -34680,7 +35091,8 @@
   "alreadyInApp": false,
   "nameEn": "Fuzzy, the Leopard Cat stud earrings",
   "variant": "FUZZY LE CHAT-LEOPARD",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -34697,7 +35109,8 @@
   "alreadyInApp": false,
   "nameEn": "Wladimir the cat stud earrings",
   "variant": "WLADIMIR",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 핑크 래커 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -34714,7 +35127,8 @@
   "alreadyInApp": false,
   "nameEn": "Wladimir the Cat sleepers ",
   "variant": "WLADIMIR",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 핑크 래커"
  },
  {
   "brand": "boucheron",
@@ -34731,7 +35145,8 @@
   "alreadyInApp": false,
   "nameEn": "Papillon de Nuit Earrings",
   "variant": "PAPILLON DE NUIT",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -34748,7 +35163,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon small earrings",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -34765,7 +35181,8 @@
   "alreadyInApp": false,
   "nameEn": "Flèche Hoop Earrings",
   "variant": "FLECHE DU TEMPS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -34782,7 +35199,8 @@
   "alreadyInApp": false,
   "nameEn": "Flèche single stud earring",
   "variant": "FLECHE DU TEMPS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34799,7 +35217,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon Ear clips",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34816,7 +35235,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon small ear clips",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34833,7 +35253,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon earrings",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -34850,7 +35271,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon ear clips",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 로즈 골드 · 다이아몬드 · 모거나이트"
  },
  {
   "brand": "boucheron",
@@ -34867,7 +35289,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon Ear clips",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -34884,7 +35307,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon pendant earrings, medium model",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34901,7 +35325,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon pendant earrings",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34918,7 +35343,8 @@
   "alreadyInApp": false,
   "nameEn": "Asymmetrical Plume de Paon earrings",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -34935,7 +35361,8 @@
   "alreadyInApp": false,
   "nameEn": "Lierre de Paris pendant earrings",
   "variant": "LIERRE DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34952,7 +35379,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon Pendant Earrings ",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -34969,7 +35397,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon pendant earrings",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 티타늄"
  },
  {
   "brand": "boucheron",
@@ -34986,7 +35415,8 @@
   "alreadyInApp": false,
   "nameEn": "Lierre de Paris Asymmetrical ear clips",
   "variant": "LIERRE DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -35003,7 +35433,8 @@
   "alreadyInApp": false,
   "nameEn": "Lierre de Paris Multi-wear pendant earrings",
   "variant": "LIERRE DE PARIS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -35020,7 +35451,8 @@
   "alreadyInApp": false,
   "nameEn": "Pompon Pendant Earrings",
   "variant": "POMPON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35037,7 +35469,8 @@
   "alreadyInApp": false,
   "nameEn": "Pompon Pendant Earrings",
   "variant": "POMPON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35054,7 +35487,8 @@
   "alreadyInApp": false,
   "nameEn": "Pompon Pendant Earrings",
   "variant": "POMPON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35071,7 +35505,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré Stud Earrings",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35088,7 +35523,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré Sleepers",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35105,7 +35541,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré Sleepers",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -35122,7 +35559,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré earrings",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -35139,7 +35577,8 @@
   "alreadyInApp": false,
   "nameEn": "Etoile de Paris Stud Earrings",
   "variant": "Etoile de Paris",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -35156,7 +35595,8 @@
   "alreadyInApp": false,
   "nameEn": "Pivoine Earrings",
   "variant": "PIVOINE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -35173,7 +35613,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Pendant Earrings",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35190,7 +35631,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron Sleepers",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35207,7 +35649,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron single stud earring",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35224,7 +35667,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Hoop Earrings",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -35241,7 +35685,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Studs",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -35258,7 +35703,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Black Edition Bracelet S",
   "variant": "QUATRE BLACK EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -35275,7 +35721,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique bracelet",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -35293,7 +35740,7 @@
   "nameEn": "Quatre Classique bracelet",
   "variant": "QUATRE CLASSIQUE",
   "jpSource": "boucheron.com/ja_jp",
-  "material": "18K 옐로우 골드 · 화이트 골드 · 핑크 골드 · 브라운 PVD · 다이아몬드"
+  "material": "옐로우 골드 · 화이트 골드 · 핑크 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35310,7 +35757,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Bracelet",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -35327,7 +35775,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Chain bracelet",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -35344,7 +35793,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Grosgrain chain bracelet",
   "variant": "QUATRE GROSGRAIN",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -35361,7 +35811,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Grosgrain chain bracelet",
   "variant": "QUATRE GROSGRAIN",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -35378,7 +35829,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre White Edition Bracelet",
   "variant": "QUATRE WHITE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 화이트 세라믹"
  },
  {
   "brand": "boucheron",
@@ -35395,7 +35847,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Black Edition Bracelet",
   "variant": "QUATRE BLACK EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 PVD"
  },
  {
   "brand": "boucheron",
@@ -35412,7 +35865,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique bracelet",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -35429,7 +35883,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique bracelet",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -35446,7 +35901,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique bracelet",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -35463,7 +35919,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Bracelet",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -35480,7 +35937,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Bracelet",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -35497,7 +35955,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Black Edition Bracelet",
   "variant": "QUATRE BLACK EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 PVD"
  },
  {
   "brand": "boucheron",
@@ -35514,7 +35973,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Bracelet, 2 Motifs",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -35531,7 +35991,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Blue Edition Bracelet",
   "variant": "QUATRE BLUE EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 블루 세라믹"
  },
  {
   "brand": "boucheron",
@@ -35548,7 +36009,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Bracelet, 2 motifs",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35565,7 +36027,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Articulated Bracelet",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -35582,7 +36045,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Cuff Bracelet",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35599,7 +36063,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Bracelet",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -35616,7 +36081,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet XS Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35633,7 +36099,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet XS Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35650,7 +36117,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet XS Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35667,7 +36135,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet S Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35684,7 +36153,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet S Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35701,7 +36171,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet XS Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -35718,7 +36189,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet, S motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35735,7 +36207,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet Double S motif",
   "variant": "SERPENT BOHEME ONYX",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -35752,7 +36225,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet, 2 S Motifs",
   "variant": "SERPENT BOHEME MALACHITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드 · 말라카이트"
  },
  {
   "brand": "boucheron",
@@ -35769,7 +36243,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet, S motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -35786,7 +36261,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet XS Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -35803,7 +36279,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet, S Motif",
   "variant": "SERPENT BOHEME RHODOLITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -35820,7 +36297,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet, S motif",
   "variant": "SERPENT BOHEME QUARTZ ROSE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드"
  },
  {
   "brand": "boucheron",
@@ -35837,7 +36315,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet, S motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35854,7 +36333,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet XS Motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -35871,7 +36351,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet, 2 S motifs",
   "variant": "SERPENT BOHEME AQUAPRASE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 아쿠아프레이즈"
  },
  {
   "brand": "boucheron",
@@ -35888,7 +36369,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème multi motifs Bracelet",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35905,7 +36387,8 @@
   "alreadyInApp": false,
   "nameEn": "Vintage Serpent Bohème Link Bracelet",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -35922,7 +36405,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Solarité Bracelet",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -35939,7 +36423,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35956,7 +36441,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -35973,7 +36459,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Vintage Cuff",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -35990,7 +36477,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bangle Bracelet",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -36007,7 +36495,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet XS Motif",
   "variant": "SERPENT BOHEME NACRE BLANCHE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드 · 마더 오브 펄"
  },
  {
   "brand": "boucheron",
@@ -36024,7 +36513,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet, five motifs",
   "variant": "SERPENT BOHEME NACRE BLANCHE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드 · 마더 오브 펄"
  },
  {
   "brand": "boucheron",
@@ -36041,7 +36531,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet, S motif",
   "variant": "SERPENT BOHEME RHODOLITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 로돌라이트 가넷"
  },
  {
   "brand": "boucheron",
@@ -36058,7 +36549,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet, five motifs",
   "variant": "SERPENT BOHEME RHODOLITE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드 · 로돌라이트 가넷"
  },
  {
   "brand": "boucheron",
@@ -36075,7 +36567,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet",
   "variant": "SERPENT BOHEME ONYX",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -36092,7 +36585,8 @@
   "alreadyInApp": false,
   "nameEn": "Wladimir the cat bracelet",
   "variant": "WLADIMIR",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 핑크 래커 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -36109,7 +36603,8 @@
   "alreadyInApp": false,
   "nameEn": "Fuzzy, the Leopard Cat bracelet",
   "variant": "FUZZY LE CHAT-LEOPARD",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 스테인리스 스틸 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -36126,7 +36621,8 @@
   "alreadyInApp": false,
   "nameEn": "Fuzzy, the Leopard Cat bracelet",
   "variant": "FUZZY LE CHAT-LEOPARD",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 스테인리스 스틸 · 블랙 래커"
  },
  {
   "brand": "boucheron",
@@ -36143,7 +36639,8 @@
   "alreadyInApp": false,
   "nameEn": "Meisa, The Chickadee Bracelet",
   "variant": "MEISA LA MESANGE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드 · 오닉스 · 사파이어"
  },
  {
   "brand": "boucheron",
@@ -36160,7 +36657,8 @@
   "alreadyInApp": false,
   "nameEn": "Python Bracelet",
   "variant": "PYTHON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드 · 에메랄드"
  },
  {
   "brand": "boucheron",
@@ -36177,7 +36675,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon Bracelet",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -36194,7 +36693,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon bracelet",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -36211,7 +36711,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon Bracelet",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -36228,7 +36729,8 @@
   "alreadyInApp": false,
   "nameEn": "Plume de Paon Bracelet",
   "variant": "PLUME DE PAON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "로즈 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -36245,7 +36747,8 @@
   "alreadyInApp": false,
   "nameEn": "Facette Bracelet",
   "variant": "FACETTE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -36262,7 +36765,8 @@
   "alreadyInApp": false,
   "nameEn": "Rivière Vendôme Bracelet",
   "variant": "RIVIERE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -36279,7 +36783,8 @@
   "alreadyInApp": false,
   "nameEn": "Rivière Vendôme Bracelet ",
   "variant": "RIVIERE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 락 크리스탈"
  },
  {
   "brand": "boucheron",
@@ -36296,7 +36801,8 @@
   "alreadyInApp": false,
   "nameEn": "Flèche bracelet",
   "variant": "FLECHE DU TEMPS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -36313,7 +36819,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Liseré Bracelet",
   "variant": "VENDOME LISERÉ",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 블랙 래커 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -36330,7 +36837,8 @@
   "alreadyInApp": false,
   "nameEn": "Vendôme Chromatique Bracelet",
   "variant": "VENDOME CHROMATIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 옐로우 골드 · 다이아몬드 · 사파이어 · 마더 오브 펄 · 마노"
  },
  {
   "brand": "boucheron",
@@ -36347,7 +36855,8 @@
   "alreadyInApp": false,
   "nameEn": "Goutte Bracelet",
   "variant": "GOUTTE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 락 크리스탈"
  },
  {
   "brand": "boucheron",
@@ -36364,7 +36873,8 @@
   "alreadyInApp": false,
   "nameEn": "Pompon Bracelet",
   "variant": "POMPON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드 · 진주 · 마더 오브 펄"
  },
  {
   "brand": "boucheron",
@@ -36381,7 +36891,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron, single wrap",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -36398,7 +36909,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron, single wrap",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -36415,7 +36927,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron, single wrap ",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -36433,7 +36946,8 @@
   "nameEn": "Jack de Boucheron, triple wrap ",
   "variant": "JACK DE BOUCHERON",
   "jpSource": "boucheron.com/ja_jp",
-  "appId": "JBT00754-B"
+  "appId": "JBT00754-B",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -36451,7 +36965,8 @@
   "nameEn": "Jack de Boucheron, triple wrap ",
   "variant": "JACK DE BOUCHERON",
   "jpSource": "boucheron.com/ja_jp",
-  "appId": "JBT00756-B"
+  "appId": "JBT00756-B",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -36469,7 +36984,8 @@
   "nameEn": "Jack de Boucheron, triple wrap ",
   "variant": "JACK DE BOUCHERON",
   "jpSource": "boucheron.com/ja_jp",
-  "appId": "JBT00757-B"
+  "appId": "JBT00757-B",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -36486,7 +37002,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron, single wrap",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -36503,7 +37020,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron, single wrap",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -36520,7 +37038,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron, single wrap ",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -36538,7 +37057,8 @@
   "nameEn": "Jack de Boucheron, triple wrap ",
   "variant": "JACK DE BOUCHERON",
   "jpSource": "boucheron.com/ja_jp",
-  "appId": "JBT00791-B"
+  "appId": "JBT00791-B",
+  "material": "화이트 골드"
  },
  {
   "brand": "boucheron",
@@ -36556,7 +37076,8 @@
   "nameEn": "Jack de Boucheron, triple wrap ",
   "variant": "JACK DE BOUCHERON",
   "jpSource": "boucheron.com/ja_jp",
-  "appId": "JBT00792-B"
+  "appId": "JBT00792-B",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -36574,7 +37095,8 @@
   "nameEn": "Jack de Boucheron, triple wrap ",
   "variant": "JACK DE BOUCHERON",
   "jpSource": "boucheron.com/ja_jp",
-  "appId": "JBT00793-B"
+  "appId": "JBT00793-B",
+  "material": "화이트 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -36591,7 +37113,8 @@
   "alreadyInApp": false,
   "nameEn": "Jack de Boucheron long necklace",
   "variant": "JACK DE BOUCHERON",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 다이아몬드"
  },
  {
   "brand": "boucheron",
@@ -36608,7 +37131,8 @@
   "alreadyInApp": false,
   "nameEn": "Serpent Bohème Bracelet XL motif",
   "variant": "SERPENT BOHEME DIAMANTS",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "boucheron",
@@ -36625,7 +37149,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Classique Bracelet Set",
   "variant": "QUATRE CLASSIQUE",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드 · 화이트 골드 · 로즈 골드 · 브라운 PVD"
  },
  {
   "brand": "boucheron",
@@ -36642,7 +37167,8 @@
   "alreadyInApp": false,
   "nameEn": "Quatre Radiant Edition Bracelet Set",
   "variant": "QUATRE RADIANT EDITION",
-  "jpSource": "boucheron.com/ja_jp"
+  "jpSource": "boucheron.com/ja_jp",
+  "material": "옐로우 골드"
  },
  {
   "brand": "vca",
@@ -56160,7 +56686,7 @@
   "fetchedAt": "2026-12-27T10:40:00+09:00",
   "nameEn": "Belle Époque Marea Cross",
   "variant": "Belle Epoque",
-  "material": "",
+  "material": "화이트 골드 · 다이아몬드 · 투르말린",
   "inStock": true
  },
  {
@@ -58056,7 +58582,7 @@
   "fetchedAt": "2026-12-27T10:40:00+09:00",
   "nameEn": "White gold earrings, 14,20 mm.",
   "variant": "Belle Epoque Reel",
-  "material": "",
+  "material": "화이트 골드",
   "jpSource": "damiani.com/ja_jp",
   "inStock": true
  },
@@ -58074,7 +58600,7 @@
   "fetchedAt": "2026-12-27T10:40:00+09:00",
   "nameEn": "White gold earrings, 10,70 mm.",
   "variant": "Belle Epoque Reel",
-  "material": "",
+  "material": "화이트 골드",
   "jpSource": "damiani.com/ja_jp",
   "inStock": true
  },
@@ -58110,7 +58636,7 @@
   "fetchedAt": "2026-12-27T10:40:00+09:00",
   "nameEn": "White gold earrings, 13 mm.",
   "variant": "Belle Epoque Reel",
-  "material": "",
+  "material": "화이트 골드",
   "jpSource": "damiani.com/ja_jp",
   "inStock": true
  },
@@ -58559,7 +59085,7 @@
   "fetchedAt": "2026-12-27T10:40:00+09:00",
   "nameEn": "White gold earrings, 5,7 mm.",
   "variant": "Belle Epoque Reel",
-  "material": "",
+  "material": "화이트 골드",
   "jpSource": "damiani.com/ja_jp",
   "inStock": true
  },
@@ -64158,7 +64684,8 @@
   "alreadyInApp": false,
   "sku": "347600",
   "flags": "from",
-  "jpSource": "bulgari.com/ja-jp"
+  "jpSource": "bulgari.com/ja-jp",
+  "material": "로즈 골드 · 다이아몬드 · 루벨라이트"
  },
  {
   "brand": "bvlgari",
